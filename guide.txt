@@ -1,0 +1,25 @@
+========================================================
+JAVAPOS_XAMPP - GABAY KUNG PAANO IPA-RUN
+========================================================
+
+1. I-EXTRACT ANG FOLDER:
+   - I-extract ang buong 'JavaPOS_XAMPP' folder sa iyong computer (hal. sa Desktop o NetBeansProjects).
+
+2. I-SETUP ANG DATABASE SA XAMPP:
+   - Buksan ang XAMPP Control Panel at i-Start ang MySQL at Apache.
+   - Buksan sa browser ang http://localhost/phpmyadmin
+   - Pumunta sa 'SQL' tab (o 'Import' tab), i-run ang file na 'database/javapos.sql'.
+
+3. ILAGAY ANG MYSQL CONNECTOR/J DRIVER:
+   - I-download ang 'mysql-connector-j-*.jar' mula sa opisyal na MySQL website.
+   - Ilagay ito sa loob ng 'lib/' folder.
+
+4. BUKSAN SA APACHE NETBEANS:
+   - Paraan A (Direct Open): Sa NetBeans, pumunta sa File > Open Project at piliin ang 'JavaPOS_XAMPP'.
+   - Paraan B (Manual Copy): Gumawa ng bagong Java with Ant > Java Application na 'JavaPOS_XAMPP' sa NetBeans, at i-copy-paste ang buong laman ng 'src/' folder dito.
+   - I-right-click ang Libraries > Add JAR/Folder at piliin ang 'mysql-connector-j-*.jar' sa 'lib/'.
+
+5. I-RUN ANG SYSTEM:
+   - I-press ang F6 sa NetBeans para bumukas ang LoginForm.
+   - Admin Login   : admin / admin123
+   - Cashier Login : cashier / cashier123

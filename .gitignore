@@ -1,0 +1,56 @@
+# Compiled class file
+*.class
+
+# Log file
+*.log
+
+# BlueJ files
+*.ctxt
+
+# Mobile Tools for Java (J2ME)
+.mtj.tmp/
+
+# Package Files #
+*.jar
+*.war
+*.nar
+*.ear
+*.zip
+*.tar.gz
+*.rar
+
+# virtual machine crash logs, see http://www.java.com/en/download/help/error_hotspot.xml
+hs_err_pid*
+replay_pid*
+
+
+# NetBeans generated files
+/build/
+/dist/
+/nbproject/private/
+/nbbuild/
+/nbdist/
+/.nb-gradle/
+
+# Temporary files
+*.class
+*.log
+*.tmp
+
+# Environment credentials
+.env
+.env.local
+
+# Operating system files
+Thumbs.db
+.DS_Store
+
+
+# MySQL Connector - exclude unnecessary package files
+/lib/mysql-connector-j-26.10.0/*
+
+# Keep the required JDBC library and documentation
+!/lib/mysql-connector-j-26.10.0/mysql-connector-j-26.10.0.jar
+!/lib/mysql-connector-j-26.10.0/LICENSE
+!/lib/mysql-connector-j-26.10.0/README
+
